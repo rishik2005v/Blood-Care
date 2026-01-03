@@ -1,0 +1,98 @@
+/* Login.css */
+
+/* Reset and basic layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  overflow: hidden; /* Prevent scrollbars unless needed */
+}
+
+/* Fullscreen container with blurred background image */
+.login-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Blurred image using pseudo-element */
+.login-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('D:himani/mini (2)/mini/src/Components/images/image.jpeg'); /* Ensure this path works in your project */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(8px);
+  z-index: 1;
+}
+
+/* Login box stays clear and above the blur */
+.login-box {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  max-width: 24rem;
+  box-shadow: 0 10px 25px rgba(213, 8, 8, 0.2);
+}
+
+/* Login title */
+.login-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* User type buttons (Donor / Acceptor) */
+.user-type-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* Base style for toggle buttons */
+.toggle-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e53e3e;
+  background-color: #e53e3e;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 0;
+}
+
+/* Hover effect */
+.toggle-btn:hover {
+  background-color: #c53030;
+  border-color: #c53030;
+}
+
+/* Round only the outer corners */
+.toggle-btn:first-child {
+  border-top-left-radius: 0.375rem;
+  border-bottom-left-radius: 0.375rem;
+}
+
+.toggle-btn:last-child {
+  border-top-right-radius: 0.375rem;
+  border-bottom-right-radius: 0.375rem;
+}
+
+/* Login button hover */
+.login-button:hover {
+  background-color: darkred;
+}
